@@ -22,8 +22,9 @@ layers released progressively from project month 6.
 
 ## Release status
 
-Repository under preparation. Materials should be considered
-drafts unless explicitly identified as a published release.
+Materials are organised by activity and dataset. Release status and terms of use must be checked in the relevant folder.
+
+The [Rome dataset](HE-RA/HERS/HERITAGE-RES/Roma/README.md) is publicly available for deliverable review. No open licence is currently granted; see its [temporary terms of use](HE-RA/HERS/HERITAGE-RES/Roma/LICENSE.md).
 
 ## Zenodo
 
@@ -32,5 +33,4 @@ are published on Zenodo.
 
 ## Terms of use
 
-Licences and attribution requirements will be specified for
-each dataset or release.
+Terms of use and attribution requirements are defined for each dataset or release. Public visibility alone does not grant a general reuse licence. Consult the corresponding dataset README and licence notice.

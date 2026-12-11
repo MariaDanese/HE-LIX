@@ -1,0 +1,12 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Description>Band_1</Description>
+    <Metadata>
+      <MDI key="STATISTICS_MINIMUM">0.24942384660244</MDI>
+      <MDI key="STATISTICS_MAXIMUM">1.4802753925323</MDI>
+      <MDI key="STATISTICS_MEAN">0.99612574234818</MDI>
+      <MDI key="STATISTICS_STDDEV">0.28278500954483</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">45.5</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>
