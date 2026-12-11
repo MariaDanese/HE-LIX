@@ -32,7 +32,7 @@ and terms of use.
 
 ## Status
 
-The [Rome dataset](Roma/README.md) is publicly consultable for deliverable review. Its current inventory contains 174 GeoTIFF rasters for 2004–2025; SO2 rasters for 2013 and 2014 are not included. DRF results are excluded.
+The [Rome dataset](Roma/README.md) is publicly consultable for deliverable review. Its current inventory contains 176 GeoTIFF rasters for 2004–2025.
 
 Reuse remains reserved pending the reference scientific publication; see [temporary terms of use](Roma/LICENSE.md). No open licence is currently granted. Other materials will be added progressively.
 
